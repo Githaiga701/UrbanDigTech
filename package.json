@@ -8,6 +8,7 @@
     "start": "next start -p 3000"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "framer-motion": "^10.12.19",
     "next": "^13.5.11",
     "react": "18.2.0",
