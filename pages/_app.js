@@ -2,6 +2,7 @@ import '../styles/globals.css'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useRouter } from 'next/router'
 import FloatingActions from '../components/FloatingActions'
+import { Analytics } from '@vercel/analytics/next'
 
 export default function App({ Component, pageProps }) {
   const router = useRouter()
@@ -19,6 +20,7 @@ export default function App({ Component, pageProps }) {
         </motion.div>
       </AnimatePresence>
       <FloatingActions />
+      <Analytics />
     </>
   )
 }
